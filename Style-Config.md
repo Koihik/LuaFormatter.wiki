@@ -71,7 +71,7 @@ function x()
     print(1)
 end
 if cond then
-	xx()
+    xx()
 end
 ```
 
