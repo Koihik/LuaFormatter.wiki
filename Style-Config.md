@@ -55,6 +55,24 @@ local xxx, yyy =
     111, 222
 ```
 
+### use_tab
+
+type: bool, default: false
+
+Use tabs for indentation.
+
+```lua
+-- use_tab: true
+function x()
+	print(1)
+end
+
+-- use_tab: false
+function x()
+    print(1)
+end
+```
+
 ### keep_simple_block_one_line
 
 type: bool, default: true
